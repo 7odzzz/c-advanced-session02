@@ -1,0 +1,17 @@
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.AssemblyInfoInputs.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.AssemblyInfo.cs
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.csproj.CoreCompileInputs.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.sourcelink.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.exe
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.deps.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.runtimeconfig.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.runtimeconfig.dev.json
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\bin\Debug\net10.0\Lec2 AdvC# Solution.pdb
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\refint\Lec2 AdvC# Solution.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.pdb
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 AdvC# Solution.genruntimeconfig.cache
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\ref\Lec2 AdvC# Solution.dll
+C:\Users\7odzz\Downloads\RouteCourse .Net\Route\Route Assigments\Lec3 AdvC# Solution\obj\Debug\net10.0\Lec2 Adv.B1F4A967.Up2Date
